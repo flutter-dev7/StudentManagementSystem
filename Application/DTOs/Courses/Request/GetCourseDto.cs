@@ -1,0 +1,11 @@
+using System;
+
+namespace Application.DTOs.Courses.Request;
+
+public class GetCourseDto
+{
+    public int Id { get; set; }
+    public string Title { get; set; } = string.Empty;
+    public string? Description { get; set; }
+    public int Duration { get; set; }
+}
